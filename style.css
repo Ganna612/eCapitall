@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.nav{
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+background-color: rgb(57, 5, 114);
+color:antiquewhite;
+font-size: 30px;
+}
+.nav .capital{
+    font-size: 40px;
+}
+.parent{
+    background: linear-gradient(rgb(57, 5, 114),rgb(0, 0, 0));
+    width:100%;
+    height:100vh;
+    color:antiquewhite;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;       
+    gap: 50px;            
+}
+/* .parent2{
+    background-color: radial-gradient(rgb(102, 77, 126),rgb(20, 2, 36) );
+} */
+.text span{
+    font-size: 50px;
+    margin:10px;
+}
+.text p{
+color: rgb(78, 76, 76);
+margin: 10px;
+}
+.text button{
+    width:130px;
+    height:50px;
+    margin:10px;
+    border-radius: 50px;
+    background-color: orangered;
+    color: blanchedalmond;
+    font-size: 20px;
+}
+.text {
+    padding-top: 20vh;
+    margin-left: 150px;
+}
+.img{
+    margin-left: 200px;
+    margin-top: 50px;
+}
+.text button:hover{
+    box-shadow: 5px 5px rgb(224, 96, 49);
+}
